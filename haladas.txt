@@ -1,0 +1,12 @@
+2026-12-09
+
+tananyag
+
+- keszen: Sze-learning Matematika 3 tananyag 26 lecke Typst jegyzetben (main.typ, main.pdf), kepletek szerkesztheto matematikai modban
+- keszen: kurzusinfok (orarend, vizsga, pontszamok) a kurzus.typ fajlban
+- keszen: eredeti PDF-ek a jegyzetek mappaban (jegyzet, segedanyag, 4 konzultacio, probavizsgak, gyakorlo, eloszlas-tablazat)
+- keszen: SCORM HTML forras a forras/scorm mappaban
+
+osszefoglalo
+
+- keszen: Matematika 3 tananyag es kurzusfajlok helyi jegyzetben, kepletekkel

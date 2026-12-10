@@ -1,0 +1,301 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<manifest identifier="Matematika (Valószínűség-számítás és matematikai statisztika) (LGB_MA002_3) (263)" version="1" xsi:schemaLocation="http://www.imsproject.org/xsd/imscp_rootv1p1p2 imscp_rootv1p1p2.xsd             http://www.adlnet.org/xsd/adlcp_rootv1p2 adlcp_rootv1p2.xsd" xmlns="http://www.imsproject.org/xsd/imscp_rootv1p1p2" xmlns:adlcp="http://www.adlnet.org/xsd/adlcp_rootv1p2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <metadata>
+    <schema>ADL SCORM</schema>
+    <schemaversion>1.2</schemaversion>
+  </metadata>
+  <organizations default="default_org">
+    <organization identifier="default_org">
+      <title>Matematika (Valószínűség-számítás és matematikai statisztika)</title>
+      <item identifier="modul1">
+        <title>I. modul: Kombinatorika, eseményalgebra és valószínűségek meghatározása kombinatorikus úton</title>
+        <item identifier="lesson1" identifierref="lesson1_resource">
+          <title>1. lecke: Kombinatorika (alapfeladatok)</title>
+        </item>
+        <item identifier="lesson2" identifierref="lesson2_resource">
+          <title>2. lecke: Kombinatorika (vegyes feladatok)</title>
+        </item>
+        <item identifier="lesson3" identifierref="lesson3_resource">
+          <title>3. lecke: Műveletek eseményekkel</title>
+        </item>
+        <item identifier="lesson4" identifierref="lesson4_resource">
+          <title>4. lecke: Valószínűségek meghatározása</title>
+        </item>
+        <item identifier="lesson5" identifierref="lesson5_resource">
+          <title>5. lecke: A klasszikus és a geometriai valószínűségi mező</title>
+        </item>
+        <item identifier="lesson6" identifierref="lesson6_resource">
+          <title>6. lecke: A feltételes valószínűség, események függetlensége</title>
+        </item>
+        <item identifier="lesson7" identifierref="lesson7_resource">
+          <title>7. lecke: A teljes valószínűség tétele és a Bayes-tétel</title>
+        </item>
+        <item identifier="lesson8" identifierref="lesson8_resource">
+          <title>Modulzáró feladatok</title>
+        </item>
+      </item>
+      <item identifier="modul2">
+        <title>II. modul: Valószínűségi változók</title>
+        <item identifier="lesson9" identifierref="lesson9_resource">
+          <title>8. lecke: A valószínűségi változó</title>
+        </item>
+        <item identifier="lesson10" identifierref="lesson10_resource">
+          <title>9. lecke: Az eloszlásfüggvény</title>
+        </item>
+        <item identifier="lesson11" identifierref="lesson11_resource">
+          <title>10. lecke: A sűrűségfüggvény</title>
+        </item>
+        <item identifier="lesson12" identifierref="lesson12_resource">
+          <title>11. lecke: A várható érték és a szórás</title>
+        </item>
+        <item identifier="lesson13" identifierref="lesson13_resource">
+          <title>12. lecke: Nevezetes diszkrét eloszlású valószínűségi változók</title>
+        </item>
+        <item identifier="lesson14" identifierref="lesson14_resource">
+          <title>13. lecke: Nevezetes folytonos eloszlású valószínűségi változók</title>
+        </item>
+        <item identifier="lesson15" identifierref="lesson15_resource">
+          <title>14. lecke: Valószínűségi változó transzformáltjának eloszlása</title>
+        </item>
+        <item identifier="lesson16" identifierref="lesson16_resource">
+          <title>15. lecke: A Markov- és a Csebisev-egyenlőtlenség</title>
+        </item>
+        <item identifier="lesson17" identifierref="lesson17_resource">
+          <title>16. lecke: Két valószínűségi változó együttes eloszlása és korrelációs együtthatója</title>
+        </item>
+        <item identifier="lesson18" identifierref="lesson18_resource">
+          <title>17. lecke: A nagy számok törvényei</title>
+        </item>
+        <item identifier="lesson19" identifierref="lesson19_resource">
+          <title>Modulzáró feladatok</title>
+        </item>
+      </item>
+      <item identifier="modul3">
+        <title>III. modul: Matematikai statisztika</title>
+        <item identifier="lesson20" identifierref="lesson20_resource">
+          <title>18. lecke: Egyszerűbb statisztikai mérőszámok meghatározása</title>
+        </item>
+        <item identifier="lesson21" identifierref="lesson21_resource">
+          <title>19. lecke: Az egy- és kétmintás u-próba</title>
+        </item>
+        <item identifier="lesson22" identifierref="lesson22_resource">
+          <title>20. lecke: Az egy- és kétmintás t-próba</title>
+        </item>
+        <item identifier="lesson23" identifierref="lesson23_resource">
+          <title>Modulzáró feladatok</title>
+        </item>
+      </item>
+      <item identifier="modul4">
+        <title>Táblázatok</title>
+        <item identifier="lesson24" identifierref="lesson24_resource">
+          <title>A görög ábécé betűi</title>
+        </item>
+        <item identifier="lesson25" identifierref="lesson25_resource">
+          <title>A standard normális eloszlás eloszlásfüggvényének (Fí) értékei</title>
+        </item>
+        <item identifier="lesson26" identifierref="lesson26_resource">
+          <title>A Student (t) eloszlás inverzének néhány értéke</title>
+        </item>
+      </item>
+    </organization>
+  </organizations>
+  <resources>
+    <resource identifier="lesson1_resource" type="webcontent" adlcp:scormtype="sco" href="lesson0.html">
+      <file href="lesson0.html" />
+      <dependency identifierref="common_files" />
+    </resource>
+    <resource identifier="lesson2_resource" type="webcontent" adlcp:scormtype="sco" href="lesson1.html">
+      <file href="lesson1.html" />
+      <dependency identifierref="common_files" />
+    </resource>
+    <resource identifier="lesson3_resource" type="webcontent" adlcp:scormtype="sco" href="lesson2.html">
+      <file href="lesson2.html" />
+      <dependency identifierref="common_files" />
+    </resource>
+    <resource identifier="lesson4_resource" type="webcontent" adlcp:scormtype="sco" href="lesson3.html">
+      <file href="lesson3.html" />
+      <dependency identifierref="common_files" />
+    </resource>
+    <resource identifier="lesson5_resource" type="webcontent" adlcp:scormtype="sco" href="lesson4.html">
+      <file href="lesson4.html" />
+      <file href="pictures/5_1.png" />
+      <dependency identifierref="common_files" />
+    </resource>
+    <resource identifier="lesson6_resource" type="webcontent" adlcp:scormtype="sco" href="lesson5.html">
+      <file href="lesson5.html" />
+      <dependency identifierref="common_files" />
+    </resource>
+    <resource identifier="lesson7_resource" type="webcontent" adlcp:scormtype="sco" href="lesson6.html">
+      <file href="lesson6.html" />
+      <dependency identifierref="common_files" />
+    </resource>
+    <resource identifier="lesson8_resource" type="webcontent" adlcp:scormtype="sco" href="lesson7.html">
+      <file href="lesson7.html" />
+      <dependency identifierref="common_files" />
+    </resource>
+    <resource identifier="lesson9_resource" type="webcontent" adlcp:scormtype="sco" href="lesson8.html">
+      <file href="lesson8.html" />
+      <dependency identifierref="common_files" />
+    </resource>
+    <resource identifier="lesson10_resource" type="webcontent" adlcp:scormtype="sco" href="lesson9.html">
+      <file href="lesson9.html" />
+      <file href="pictures/9_1.png" />
+      <file href="pictures/9_2.png" />
+      <file href="pictures/9_3.png" />
+      <file href="pictures/9_4.png" />
+      <file href="pictures/9_5.png" />
+      <file href="pictures/9_6.png" />
+      <dependency identifierref="common_files" />
+    </resource>
+    <resource identifier="lesson11_resource" type="webcontent" adlcp:scormtype="sco" href="lesson10.html">
+      <file href="lesson10.html" />
+      <dependency identifierref="common_files" />
+    </resource>
+    <resource identifier="lesson12_resource" type="webcontent" adlcp:scormtype="sco" href="lesson11.html">
+      <file href="lesson11.html" />
+      <dependency identifierref="common_files" />
+    </resource>
+    <resource identifier="lesson13_resource" type="webcontent" adlcp:scormtype="sco" href="lesson12.html">
+      <file href="lesson12.html" />
+      <file href="pictures/12_1.png" />
+      <dependency identifierref="common_files" />
+    </resource>
+    <resource identifier="lesson14_resource" type="webcontent" adlcp:scormtype="sco" href="lesson13.html">
+      <file href="lesson13.html" />
+      <file href="pictures/13_1.png" />
+      <dependency identifierref="common_files" />
+    </resource>
+    <resource identifier="lesson15_resource" type="webcontent" adlcp:scormtype="sco" href="lesson14.html">
+      <file href="lesson14.html" />
+      <dependency identifierref="common_files" />
+    </resource>
+    <resource identifier="lesson16_resource" type="webcontent" adlcp:scormtype="sco" href="lesson15.html">
+      <file href="lesson15.html" />
+      <dependency identifierref="common_files" />
+    </resource>
+    <resource identifier="lesson17_resource" type="webcontent" adlcp:scormtype="sco" href="lesson16.html">
+      <file href="lesson16.html" />
+      <file href="pictures/16_1.png" />
+      <dependency identifierref="common_files" />
+    </resource>
+    <resource identifier="lesson18_resource" type="webcontent" adlcp:scormtype="sco" href="lesson17.html">
+      <file href="lesson17.html" />
+      <dependency identifierref="common_files" />
+    </resource>
+    <resource identifier="lesson19_resource" type="webcontent" adlcp:scormtype="sco" href="lesson18.html">
+      <file href="lesson18.html" />
+      <dependency identifierref="common_files" />
+    </resource>
+    <resource identifier="lesson20_resource" type="webcontent" adlcp:scormtype="sco" href="lesson19.html">
+      <file href="lesson19.html" />
+      <file href="pictures/18_1.png" />
+      <file href="pictures/18_2.png" />
+      <file href="pictures/18_3.png" />
+      <dependency identifierref="common_files" />
+    </resource>
+    <resource identifier="lesson21_resource" type="webcontent" adlcp:scormtype="sco" href="lesson21.html">
+      <file href="lesson21.html" />
+      <dependency identifierref="common_files" />
+    </resource>
+    <resource identifier="lesson22_resource" type="webcontent" adlcp:scormtype="sco" href="lesson22.html">
+      <file href="lesson22.html" />
+      <dependency identifierref="common_files" />
+    </resource>
+    <resource identifier="lesson23_resource" type="webcontent" adlcp:scormtype="sco" href="lesson23.html">
+      <file href="lesson23.html" />
+      <dependency identifierref="common_files" />
+    </resource>
+    <resource identifier="lesson24_resource" type="webcontent" adlcp:scormtype="sco" href="lesson24.html">
+      <file href="lesson24.html" />
+      <dependency identifierref="common_files" />
+    </resource>
+    <resource identifier="lesson25_resource" type="webcontent" adlcp:scormtype="sco" href="lesson25.html">
+      <file href="lesson25.html" />
+      <dependency identifierref="common_files" />
+    </resource>
+    <resource identifier="lesson26_resource" type="webcontent" adlcp:scormtype="sco" href="lesson26.html">
+      <file href="lesson26.html" />
+      <dependency identifierref="common_files" />
+    </resource>
+    <resource identifier="common_files" type="webcontent" adlcp:scormtype="asset">
+      <file href="shared/scormfunctions.js" />
+      <file href="shared/crypto-js.js" />
+      <file href="coedu.js" />
+      <file href="images/bullet1.gif" />
+      <file href="images/bullet2.gif" />
+      <file href="images/b_down.gif" />
+      <file href="images/b_down_on.gif" />
+      <file href="images/b_up.gif" />
+      <file href="images/b_up_on.gif" />
+      <file href="images/c_back.gif" />
+      <file href="images/c_ext.gif" />
+      <file href="images/c_high02.gif" />
+      <file href="images/c_high04.gif" />
+      <file href="images/c_high06.gif" />
+      <file href="images/c_high07.gif" />
+      <file href="images/c_high11.gif" />
+      <file href="images/c_marker.gif" />
+      <file href="images/c_triangle.gif" />
+      <file href="images/c_triangle2.gif" />
+      <file href="images/ikon_quiz.gif" />
+      <file href="images/link.gif" />
+      <file href="images/link_c.gif" />
+      <file href="images/link_down.gif" />
+      <file href="images/link_down_on.gif" />
+      <file href="images/link_expl.gif" />
+      <file href="images/link_formula.gif" />
+      <file href="images/link_multimedia.gif" />
+      <file href="images/link_p.gif" />
+      <file href="images/link_pic.gif" />
+      <file href="images/link_url.gif" />
+      <file href="images/link_url_on.gif" />
+      <file href="images/lnk_cv.gif" />
+      <file href="images/lnk_cv_.gif" />
+      <file href="images/lnk_dl.gif" />
+      <file href="images/lnk_dl_.gif" />
+      <file href="images/lnk_formula.gif" />
+      <file href="images/lnk_formula_.gif" />
+      <file href="images/lnk_glossary.gif" />
+      <file href="images/lnk_glossary_.gif" />
+      <file href="images/lnk_index.gif" />
+      <file href="images/lnk_index_.gif" />
+      <file href="images/lnk_link.gif" />
+      <file href="images/lnk_link_.gif" />
+      <file href="images/lnk_media.gif" />
+      <file href="images/lnk_media_.gif" />
+      <file href="images/lnk_pic.gif" />
+      <file href="images/lnk_pic_.gif" />
+      <file href="images/lnk_schedule.gif" />
+      <file href="images/lnk_schedule_.gif" />
+      <file href="images/multimedia.gif" />
+      <file href="images/next_click.gif" />
+      <file href="images/next_off.gif" />
+      <file href="images/next_over.gif" />
+      <file href="images/path_dragger.gif" />
+      <file href="images/path_stretch.gif" />
+      <file href="images/picfr_1.gif" />
+      <file href="images/picfr_2.gif" />
+      <file href="images/picfr_3.gif" />
+      <file href="images/picfr_4.gif" />
+      <file href="images/picfr_5.gif" />
+      <file href="images/picfr_6.gif" />
+      <file href="images/pic_t_1.gif" />
+      <file href="images/pic_t_2.gif" />
+      <file href="images/pic_t_3.gif" />
+      <file href="images/pic_t_4.gif" />
+      <file href="images/pic_zoom.gif" />
+      <file href="images/pic_zoom_on.gif" />
+      <file href="images/prev_click.gif" />
+      <file href="images/prev_off.gif" />
+      <file href="images/prev_over.gif" />
+      <file href="images/t_mehet.gif" />
+      <file href="images/t_mehet_on.gif" />
+      <file href="css/coedu.css" />
+      <file href="css/coedu_lesson.css" />
+      <file href="css/coedu_main.css" />
+      <file href="css/coedu_old.css" />
+      <file href="css/colors.css" />
+      <file href="css/layout.css" />
+    </resource>
+  </resources>
+</manifest>
