@@ -10,3 +10,15 @@ tananyag
 osszefoglalo
 
 - keszen: Matematika 3 tananyag es kurzusfajlok helyi jegyzetben, kepletekkel
+
+2026-12-10
+
+feladattipusok
+
+- keszen: feladattipusok.md - 87 szamolasi feladattipus 17 temakorben + elmeleti kerdesek, tipusonkent megoldasi lepesek
+- keszen: minden peldafeladat forrasazonositoval besorolva (tananyag, modulzaro, gyakorlo, probavizsgak, 4 konzultacio, segedanyag, jegyzet)
+- keszen: csillaggal jelolve a vizsgaszeru (gyakorlo/probavizsga) tipusok
+
+osszefoglalo
+
+- keszen: feladattipus-katalogus az osszes anyag peldaival

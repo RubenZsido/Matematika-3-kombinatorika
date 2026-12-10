@@ -1,0 +1,19 @@
+---
+description: Suggest a conventional commit message after each edit
+alwaysApply: true
+---
+
+# Commit Message Suggestions
+
+After every edit, end the response with a suggested conventional commit message.
+
+- Format: `type: summary` (types: feat, fix, docs, refactor, chore, style, test)
+- Use simple, plain words
+- Keep the summary under 7 words, lowercase, no trailing period
+
+Examples:
+
+```
+docs: add matrix task types
+fix: correct integral example
+```
